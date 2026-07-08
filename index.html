@@ -5,62 +5,238 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Homes & Apartments</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
-    
-    <h2>Rent your dream appartment here, in Asilah Marina Golf!</h2>
-    <p>Luxury appartments, beautiful views, Calm and chill place for an unforgottable summer amazing prices!</p>
+    <header class="site-header">
+        <a class="brand" href="#home">Asilah Marina Rentals</a>
 
-    <h3>Why us?</h3>
-    <p>We are not the only one in the domain, but we may be the one serving quality, fast and cheap renter for your best time here in Asilah, Morocco.</p>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
 
-    <h3>Some of beautiful views our appartments have:</h3>
-    <p class="placeholder">#Slider for Pictures goes here</p>
+        <nav class="site-menu" aria-label="Main menu">
+            <a href="#apartments">Apartments</a>
+            <a href="#socials">Socials</a>
+            <a href="#location">Locate Us</a>
+            <a href="#rent">Rent</a>
+            <a href="application.html">Application</a>
+        </nav>
+    </header>
 
-    <h3>Prices</h3>
-    <p>Some of these appartments, as well as their beautiful looking views might make you wonder how much it will cost. But with us, you will have the option to choose the appartment you'd like to rent. No forced high end ones, No extra costs.</p>
+    <main id="home">
+        <section class="hero reveal">
+            <div class="hero-content">
+                <p class="eyebrow">Asilah, Morocco</p>
+                <h1>Rent your dream apartment in Asilah Marina Golf.</h1>
+                <p>Luxury apartments, beautiful views, calm summer stays, and flexible prices you can edit anytime.</p>
+                <div class="hero-actions">
+                    <a class="button primary" href="#apartments">View Apartments</a>
+                    <a class="button secondary" href="application.html">List Your Apartment</a>
+                </div>
+            </div>
+        </section>
 
-        <h4>1 Room + Living Room + Kitchen...</h4>
-        <p>Starts from 850MAD, Up to 1000MAD per night depending on view and location.</p>
+        <section class="section reveal">
+            <h2>Why us?</h2>
+            <p>We are not the only one in the domain, but we may be the one serving quality, fast and affordable renting for your best time here in Asilah, Morocco.</p>
+        </section>
 
-        <p class="placeholder">##Pics go here</p>
+        <section class="section reveal" id="views">
+            <h2>Some beautiful views our apartments have</h2>
+            <div class="slider" data-slider>
+                <button class="slider-button previous" type="button" data-previous aria-label="Previous picture">‹</button>
+                <div class="slider-track">
+                    <div class="slide">Add view picture 1</div>
+                    <div class="slide">Add view picture 2</div>
+                    <div class="slide">Add view picture 3</div>
+                </div>
+                <button class="slider-button next" type="button" data-next aria-label="Next picture">›</button>
+            </div>
+        </section>
 
-        <h4>2 Rooms + Living Room + Kitchen...</h4>
-        <p>Starts from 950MAD, Up to 1200MAD per night depending on the view, location and desired duration.</p>
-        
-        <p class="placeholder">##Pics go here.</p>
+        <section class="section reveal" id="apartments">
+            <h2>Prices & Apartments</h2>
+            <p>Choose the apartment you would like to rent. No forced high-end ones, no surprise extra costs. Availability and prices can be updated from the private admin area.</p>
+        </section>
 
-        <h4>3 Rooms + Living Room + Kitchen...</h4>
-        <p>Starts from 1000MAD, Up to 1300MAD per night depending on the view, location and desired duration.</p>
+        <section class="apartment-grid reveal" id="apartment-list">
+            <article class="apartment-card" data-apartment-id="apt-1" data-available="yes">
+                <div class="card-top">
+                    <h3>1 Room + Living Room + Kitchen</h3>
+                    <span class="status available">Available</span>
+                </div>
+                <p>Starts from 850MAD, up to 1000MAD per night depending on view and location.</p>
+                <p class="price-tag">850MAD - 1000MAD / night</p>
+                <div class="slider small-slider" data-slider>
+                    <button class="slider-button previous" type="button" data-previous aria-label="Previous picture">‹</button>
+                    <div class="slider-track">
+                        <div class="slide">1 room picture 1</div>
+                        <div class="slide">1 room picture 2</div>
+                        <div class="slide">1 room picture 3</div>
+                    </div>
+                    <button class="slider-button next" type="button" data-next aria-label="Next picture">›</button>
+                </div>
+            </article>
 
-        <p class="placeholder">##Pics go here.</p>
+            <article class="apartment-card" data-apartment-id="apt-2" data-available="yes">
+                <div class="card-top">
+                    <h3>2 Rooms + Living Room + Kitchen</h3>
+                    <span class="status available">Available</span>
+                </div>
+                <p>Starts from 950MAD, up to 1200MAD per night depending on the view, location and desired duration.</p>
+                <p class="price-tag">950MAD - 1200MAD / night</p>
+                <div class="slider small-slider" data-slider>
+                    <button class="slider-button previous" type="button" data-previous aria-label="Previous picture">‹</button>
+                    <div class="slider-track">
+                        <div class="slide">2 rooms picture 1</div>
+                        <div class="slide">2 rooms picture 2</div>
+                        <div class="slide">2 rooms picture 3</div>
+                    </div>
+                    <button class="slider-button next" type="button" data-next aria-label="Next picture">›</button>
+                </div>
+            </article>
 
-    <h3>Ex-Customers Reviews</h3>
-    <p class="placeholder">##Google Reviews go here, API + Must be hand-designed for design.</p>
+            <article class="apartment-card" data-apartment-id="apt-3" data-available="no">
+                <div class="card-top">
+                    <h3>3 Rooms + Living Room + Kitchen</h3>
+                    <span class="status unavailable">Unavailable</span>
+                </div>
+                <p>Starts from 1000MAD, up to 1300MAD per night depending on the view, location and desired duration.</p>
+                <p class="price-tag">1000MAD - 1300MAD / night</p>
+                <div class="slider small-slider" data-slider>
+                    <button class="slider-button previous" type="button" data-previous aria-label="Previous picture">‹</button>
+                    <div class="slider-track">
+                        <div class="slide">3 rooms picture 1</div>
+                        <div class="slide">3 rooms picture 2</div>
+                        <div class="slide">3 rooms picture 3</div>
+                    </div>
+                    <button class="slider-button next" type="button" data-next aria-label="Next picture">›</button>
+                </div>
+            </article>
+        </section>
 
+        <section class="section reveal" id="reviews">
+            <h2>Ex-Customers Reviews</h2>
+            <div class="reviews-box" id="google-reviews">
+                <article>
+                    <strong>Google Reviews</strong>
+                    <p>Reviews are connected through our Google Maps listing. A full live review feed can be added later from the server with the Google Places API.</p>
+                    <a class="button primary" id="google-reviews-link" href="#" target="_blank" rel="noopener">Open Google Reviews</a>
+                </article>
+            </div>
+        </section>
 
-<footer>
-    <h3>FAQ</h3>
-        <h4>Is the place secure?</h4>
-        <p>The whole complexe is fully secured, finding many security gards every 250m along all the Project.</p>
+        <section class="section reveal" id="location">
+            <h2>Locate Us</h2>
+            <p>Find the apartment location and directions through Google Maps.</p>
+            <a class="button primary" href="#" target="_blank" rel="noopener">Open Google Maps</a>
+        </section>
 
-        <h4>Is there a place to park my car?</h4>
-        <p>Yes, you can park your car anywhere on the side of the road, where the sidewalk is colored in green and white.</p>
+        <section class="section reveal" id="rent">
+            <h2>Rent your apartment with us</h2>
+            <p>If you own an apartment in Asilah Marina Golf, you can apply to let us rent it for guests in exchange for commissions and a general management fee.</p>
+            <div class="info-list">
+                <p>1. You send us apartment details, pictures, prices, and availability.</p>
+                <p>2. We prepare the listing and communicate with interested renters.</p>
+                <p>3. You receive bookings while we handle the renting process based on your terms.</p>
+            </div>
+        </section>
+    </main>
 
-        <h4>How many pools are there?</h4>
-        <p>The project offers more than 7 pools, free to swim in, as long as you bring your bracelets with you.</p>
+    <footer id="socials" class="reveal">
+        <h2>FAQ</h2>
+        <h3>Is the place secure?</h3>
+        <p>The whole complex is fully secured, with security guards across the project.</p>
 
-        <h4>What are Bracelets?</h4>
-        <p>Bracelets are the key offering you the access to be able to join the pools, Kids play-park, Discounts on AQUA park.</p>
+        <h3>Is there a place to park my car?</h3>
+        <p>Yes, you can park your car where the sidewalk is colored green and white.</p>
 
-        <h4>Do I need to pay to be able to get those bracelets?</h4>
-        <p>No, once you rent an appartment in the project, you automatically get them with no additional costs.</p>
+        <h3>How many pools are there?</h3>
+        <p>The project offers more than 7 pools, free to swim in as long as you bring your bracelets with you.</p>
 
-        <h4>Can I give the bracelets to some people?</h4>
-        <p>As mentioned, you are renting the appartment as well as its bracelets, giving them to people and not returning them once your vacation ends may result serious problems. Bracelets are the only way to prove your belonging to the project.</p>
+        <h3>What are bracelets?</h3>
+        <p>Bracelets are the key giving you access to pools, the kids play-park, and discounts on AQUA park.</p>
 
-    <p>Copyright ©2026 All rights reserved. Not affiliated with neither with Asilah Marina Golf's administration, nor the Project's Company</p>
-</footer>
+        <h3>Do I need to pay to get those bracelets?</h3>
+        <p>No, once you rent an apartment in the project, you automatically get them with no additional costs.</p>
 
+        <h3>Can I give the bracelets to other people?</h3>
+        <p>Giving them to people and not returning them once your vacation ends may result in serious problems. Bracelets are the only way to prove your belonging to the project.</p>
+
+        <div class="footer-socials" aria-label="Social media links">
+            <a href="#" aria-label="Instagram" target="_blank" rel="noopener">IG</a>
+            <a href="#" aria-label="Facebook" target="_blank" rel="noopener">FB</a>
+            <a href="#" aria-label="WhatsApp" target="_blank" rel="noopener">WA</a>
+        </div>
+
+        <p class="copyright">Copyright ©2026 All rights reserved. Not affiliated with Asilah Marina Golf's administration, nor the project's company.</p>
+    </footer>
+
+    <button class="admin-toggle" type="button" aria-expanded="false" hidden>Admin</button>
+
+    <dialog class="login-dialog" id="admin-login">
+        <form class="login-card" method="dialog">
+            <h2>Admin Login</h2>
+            <p>Private editing area. Change this password in <code>script.js</code> before publishing.</p>
+            <label>
+                Password
+                <input type="password" id="admin-password" autocomplete="current-password">
+            </label>
+            <p class="login-error" id="login-error"></p>
+            <div class="admin-actions">
+                <button class="button primary" id="admin-login-button" type="button">Login</button>
+                <button class="button ghost" type="button" id="admin-login-close">Close</button>
+            </div>
+        </form>
+    </dialog>
+
+    <aside class="admin-panel" aria-label="Apartment admin panel">
+        <div class="admin-panel-header">
+            <h2>Apartment Admin</h2>
+            <button class="admin-close" type="button" aria-label="Close admin panel">×</button>
+        </div>
+
+        <form class="admin-form">
+            <label>
+                Apartment name
+                <input type="text" id="admin-title" placeholder="Example: Sea View Studio" required>
+            </label>
+
+            <label>
+                Description
+                <textarea id="admin-description" rows="3" placeholder="Short apartment details"></textarea>
+            </label>
+
+            <label>
+                Price
+                <input type="text" id="admin-price" placeholder="900MAD - 1100MAD / night">
+            </label>
+
+            <label>
+                Status
+                <select id="admin-status">
+                    <option value="yes">Available</option>
+                    <option value="no">Unavailable</option>
+                </select>
+            </label>
+
+            <label>
+                Apartment pictures
+                <input type="file" id="admin-images" accept="image/*" multiple>
+            </label>
+
+            <input type="hidden" id="admin-id">
+
+            <div class="admin-actions">
+                <button class="button primary" type="submit">Save</button>
+                <button class="button ghost" type="button" id="admin-new">New</button>
+            </div>
+        </form>
+
+        <div class="admin-list" id="admin-list"></div>
+    </aside>
 </body>
 </html>

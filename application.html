@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apartment Owner Application</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html#home">Asilah Marina Rentals</a>
+
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="site-menu" aria-label="Main menu">
+            <a href="index.html#apartments">Apartments</a>
+            <a href="index.html#socials">Socials</a>
+            <a href="index.html#location">Locate Us</a>
+            <a href="index.html#rent">Rent</a>
+            <a href="application.html">Application</a>
+        </nav>
+    </header>
+
+    <main id="home">
+        <section class="hero reveal compact-hero">
+            <div class="hero-content">
+                <p class="eyebrow">Owner Application</p>
+                <h1>Let us rent your apartment.</h1>
+                <p>Send your apartment details, pictures, availability, and preferred price range. We will contact you about commission and management fees.</p>
+            </div>
+        </section>
+
+        <section class="section reveal">
+            <h2>Apartment Application</h2>
+            <form class="application-form" action="server/apply.php" method="post" enctype="multipart/form-data">
+                <label>
+                    Full name
+                    <input type="text" name="owner_name" required>
+                </label>
+
+                <label>
+                    Phone or WhatsApp
+                    <input type="tel" name="phone" required>
+                </label>
+
+                <label>
+                    Email
+                    <input type="email" name="email">
+                </label>
+
+                <label>
+                    Apartment location
+                    <input type="text" name="location" placeholder="Building, floor, view, nearby entrance">
+                </label>
+
+                <label>
+                    Apartment type
+                    <select name="apartment_type">
+                        <option>1 Room + Living Room + Kitchen</option>
+                        <option>2 Rooms + Living Room + Kitchen</option>
+                        <option>3 Rooms + Living Room + Kitchen</option>
+                        <option>Other</option>
+                    </select>
+                </label>
+
+                <label>
+                    Desired price range
+                    <input type="text" name="price_range" placeholder="Example: 900MAD - 1200MAD / night">
+                </label>
+
+                <label>
+                    Availability
+                    <textarea name="availability" rows="3" placeholder="Tell us when the apartment is available"></textarea>
+                </label>
+
+                <label>
+                    Notes
+                    <textarea name="notes" rows="4" placeholder="Rules, equipment, view, pool bracelets, parking, etc."></textarea>
+                </label>
+
+                <label>
+                    Apartment pictures
+                    <input type="file" name="pictures[]" accept="image/*" multiple>
+                </label>
+
+                <button class="button primary" type="submit">Submit Application</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
