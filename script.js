@@ -3,11 +3,11 @@
   Use /index.html?admin=1 or /index.html#admin to reveal the admin login.
   Change adminPassword before sharing a public test.
 */
-const adminPassword = "change-this-password";
+const adminPassword = "zizo5555";
 
 const siteLinks = {
-    instagram: "#",
-    facebook: "#",
+    instagram: "https://www.instagram.com/location_marina_golf",
+    facebook: "https://www.facebook.com/asilahmarinagolf",
     whatsapp: "https://wa.me/212770819005",
     googleMaps: "https://maps.app.goo.gl/dLWz7EgMj5Yqdyrr8"
 };
